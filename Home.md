@@ -10,7 +10,8 @@
 
 ## 成员简介
 
-准备中
+<!-- readme: contributors -start -->
+<!-- readme: contributors -end -->
 
 ## 成员技术画像(Roadmap)
 
@@ -25,6 +26,7 @@
 ## 成员学习计划-进度面板(Github Milestone)
 
 准备中
+
 
 
 
