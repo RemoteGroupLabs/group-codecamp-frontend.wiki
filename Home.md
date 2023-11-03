@@ -10,8 +10,7 @@
 
 ## 成员简介
 
-<!-- readme: contributors -start -->
-<!-- readme: contributors -end -->
+![](https://github.com/168-platform/frontend-study/blob/main/CONTRIBUTORS.svg)
 
 ## 成员技术画像(Roadmap)
 
