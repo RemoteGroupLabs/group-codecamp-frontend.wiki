@@ -11,12 +11,11 @@
 
 ## 成员简介
 
-<!-- readme: contributors -start -->
-<!-- readme: contributors -end -->
+![](https://github.com/168-platform/frontend-study/blob/main/CONTRIBUTORS.svg)
 
 ## 成员技术画像(Roadmap)
 
-**熊鑫鑫(辅导员)**
+**talkbear(辅导员)**
 
 <a href="https://roadmap.sh"><img src="https://api.roadmap.sh/v1-badge/wide/650f84cfd5295d7a813c4703?variant=light&roadmaps=ai-data-scientist%2C6535197eb5d7a4eb01f6725a%2Cjavascript%2Cfrontend" alt="roadmap.sh"/></a>
 
